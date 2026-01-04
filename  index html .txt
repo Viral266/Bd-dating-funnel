@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🔥 BD Girls Near You!</title>
+
+<!-- Facebook Open Graph -->
+<meta property="og:title" content="🔥 BD Girls Near You!"/>
+<meta property="og:description" content="Click on profiles, chat & meet! High CPM Ads integrated."/>
+<meta property="og:image" content="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?w=600"/>
+<meta property="og:url" content="https://your-live-site-url.com"/>
+<meta property="og:type" content="website"/>
+<meta name="description" content="Meet BD Girls near you! Click profiles, chat & meet. High CPM integrated.">
+
+<style>
+*{box-sizing:border-box;}
+body{margin:0;font-family:Arial,sans-serif;background:#0b0b0b;color:#fff;}
+.header{padding:18px;text-align:center;background:linear-gradient(135deg,#ff0057,#ff7a00);}
+.header h1{margin:0;font-size:24px;}
+.header p{margin:6px 0 0;font-size:14px;color:#ffd1dc;}
+.profiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;padding:14px;}
+.card{background:#161616;border-radius:14px;overflow:hidden;position:relative;cursor:pointer;filter:blur(5px);transition:0.3s;}
+.card.unlocked{filter:blur(0);}
+.card img{width:100%;height:180px;object-fit:cover;}
+.online{position:absolute;top:10px;left:10px;background:#00ff6a;color:#000;padding:3px 8px;border-radius:12px;font-size:11px;font-weight:bold;}
+.info{padding:10px;}
+.info h3{margin:0;font-size:16px;}
+.info span{font-size:12px;color:#bbb;}
+.ctrBtn{display:block;width:100%;margin-top:8px;background:#ff0057;text-align:center;padding:10px;border-radius:20px;color:#fff;font-weight:bold;text-decoration:none;font-size:14px;}
+.ctaBar{position:fixed;bottom:0;left:0;right:0;z-index:99;background:#111;display:flex;gap:10px;padding:10px;}
+.ctaBtn{flex:1;text-align:center;padding:12px 0;border-radius:25px;font-weight:bold;text-decoration:none;color:#fff;font-size:14px;}
+.whatsapp{background:#25D366}
+.call{background:#ff0057}
+.overlay{position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(0,0,0,.7);display:flex;align-items:center;justify-content:center;z-index:9999;}
+.box{background:#1a1a1a;border-radius:16px;padding:20px;width:86%;max-width:330px;text-align:center;box-shadow:0 0 25px rgba(255,0,87,.35);}
+.box h2{margin:0 0 10px;color:#ff4d79;}
+.box p{font-size:14px;line-height:1.6;}
+.box button{margin-top:12px;width:100%;background:#ff0057;border:none;color:#fff;padding:12px;border-radius:22px;font-size:16px;}
+#profileModal{display:none;position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(0,0,0,.85);align-items:center;justify-content:center;z-index:9999;}
+#profileModal .box{width:90%;max-width:350px;}
+#chatToast{position:fixed;bottom:80px;left:10px;right:10px;background:#222;border-radius:12px;padding:12px;display:none;z-index:9998;font-size:14px;}
+#chatToast b{color:#ff4d79;}
+</style>
+</head>
+<body>
+
+<!-- Welcome Popup -->
+<div id="welcome" class="overlay">
+  <div class="box">
+    <h2>👋 স্বাগতম</h2>
+    <p>আপনাকে স্বাগতম।<br>প্রোফাইল দেখুন এবং কথা বলুন।</p>
+    <button onclick="closeWelcome()">প্রোফাইল দেখুন</button>
+  </div>
+</div>
+
+<!-- Profile Modal -->
+<div id="profileModal" class="overlay">
+  <div class="box">
+    <img src="" alt="Profile" class="profileImg" style="width:100%;border-radius:14px;margin-bottom:10px;">
+    <h2 class="name">Name</h2>
+    <p class="age">Age</p>
+    <p class="city">City</p>
+    <a href="javascript:void(0)" class="ctrBtn" onclick="adClick()">Click to Chat</a>
+  </div>
+</div>
+
+<div class="header">
+  <h1>🔥 BD Girls Near You</h1>
+  <p>যেকোনো প্রোফাইলে ট্যাপ করুন</p>
+</div>
+
+<div class="profiles" id="profileGrid"></div>
+
+<!-- WhatsApp / Call CTA -->
+<div class="ctaBar">
+  <a href="javascript:void(0)" class="ctaBtn whatsapp" onclick="adClick()">WhatsApp এ কথা বলুন</a>
+  <a href="javascript:void(0)" class="ctaBtn call" onclick="adClick()">Call Now</a>
+</div>
+
+<div id="chatToast"></div>
+
+<script>
+// ===== CONFIG =====
+var AD_LINKS = [
+  "https://adsterra-directlink.com",
+  <script>
+  atOptions = {
+    'key' : 'a8d6221b407c02a604673df64836141e',
+    'format' : 'iframe',
+    'height' : 300,
+    'width' : 160,
+    'params' : {}
+  };
+</script>
+<script src="https://www.highperformanceformat.com/a8d6221b407c02a604673df64836141e/invoke.js"></script>
+  <script src="https://pl25166049.effectivegatecpm.com/ea/5e/02/ea5e028f30421b216deda1c399a73aec.js"></script>
+https://www.effectivegatecpm.com/imvnwmca9y?key=83219fec9d88d08da6e0793c1243ddab
+];
+
+function getRandomAd(){ return AD_LINKS[Math.floor(Math.random()*AD_LINKS.length)]; }
+
+// ===== DATA =====
+const femaleNames=["Ayesha","Nusrat","Jannat","Mim","Sadia","Tanjila","Ritu"];
+const femaleImages=[
+  "https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?w=600",
+  "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=600"
+];
+const areas=["Mirpur","Dhanmondi","Uttara","Banani","Mohammadpur","Gulshan"];
+
+const grid=document.getElementById("profileGrid");
+
+// ===== FUNCTIONS =====
+function generateProfiles(n=6){
+  grid.innerHTML="";
+  for(let i=0;i<n;i++){
+    let name=femaleNames[Math.floor(Math.random()*femaleNames.length)];
+    let img=femaleImages[Math.floor(Math.random()*femaleImages.length)];
+    const age=Math.floor(Math.random()*8)+21;
+    const area=areas[Math.floor(Math.random()*areas.length)];
+    const km=Math.floor(Math.random()*5)+1;
+    const card=document.createElement('div');
+    card.className="card";
+    card.innerHTML=`<div class="online">● Online</div><img src="${img}" loading="lazy"><div class="info"><h3>${name}, ${age}</h3><span>${area} · ${km} km away</span></div><a href="javascript:void(0)" class="ctrBtn" onclick="openProfileModal('${name}',${age},'${area}','${img}')">Click to Chat</a>`;
+    grid.appendChild(card);
+  }
+}
+
+// ===== PROFILE MODAL & AUTO AD =====
+function openProfileModal(name, age, city, img){
+  let modal=document.getElementById("profileModal");
+  modal.querySelector(".profileImg").src=img;
+  modal.querySelector(".name").innerText=name;
+  modal.querySelector(".age").innerText="Age: "+age;
+  modal.querySelector(".city").innerText="City: "+city;
+  modal.style.display="flex";
+  setTimeout(()=>{ window.open(getRandomAd(), "_blank"); },2000);
+}
+
+// ===== FAKE CHAT =====
+const fakeUsers = ["Ayesha","Nusrat","Jannat","Mim"];
+function showFakeChat(){
+  const t = document.getElementById("chatToast");
+  t.style.display="flex";
+  const user=fakeUsers[Math.floor(Math.random()*fakeUsers.length)];
+  const msgs=[
+    `💬 <b>${user}</b> আপনাকে মেসেজ পাঠিয়েছে`,
+    `💬 <b>${user}</b> আপনাকে চ্যাট করতে চায়`,
+    `💬 <b>${user}</b> এখন অনলাইনে`
+  ];
+  let msg=msgs[Math.floor(Math.random()*msgs.length)];
+  t.innerHTML=msg;
+  setTimeout(()=>{ t.style.display="none"; }, 3500);
+}
+
+// ===== CTA CLICK =====
+function adClick(){ window.open(getRandomAd(),"_blank"); }
+function closeWelcome(){ document.getElementById("welcome").style.display="none"; }
+
+// ===== AUTO CHAT LOOP =====
+function autoChatLoop(){
+  let delay=Math.floor(Math.random()*15000)+5000;
+  setTimeout(()=>{ showFakeChat(); autoChatLoop(); }, delay);
+}
+
+// ===== INIT =====
+generateProfiles(6);
+setInterval(()=>generateProfiles(6),4000);
+autoChatLoop();
+</script>
+</body>
+</html>
